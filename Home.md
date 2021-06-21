@@ -19,7 +19,7 @@ This project will be implemented with the following technologies:
 - Marvel API
 
 ### Wireframe
-<img src="https://wireframe.cc/ocWgrq" />
+<img src="https://imgur.com/a/dylK6pZ" />
 
 
 
