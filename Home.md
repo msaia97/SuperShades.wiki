@@ -18,8 +18,9 @@ This project will be implemented with the following technologies:
 - CSS
 - Marvel API
 
+### Wireframe
+<img src="https://wireframe.cc/ocWgrq" />
 
-https://wireframe.cc/ocWgrq
 
 
 
