@@ -3,13 +3,14 @@ Welcome to the SuperShades wiki! Super Shades is a site where you can check out 
 * [Functionality and other MVP's](https://github.com/msaia97/SuperShades/wiki/Functionality-&-MVP)
 
 ### Functionality & MVP
-- Implement welcome modal
-- Incorporate use of D3.js (JavaScript library for manipulating docs based on data)
-- Display json data as circles
-- Scale bubble chart circles with value of each power level
-- Showcases anime image and video via onClick event
-- BONUS: Hover over circles to show clip playing in circle background (zoom to appropriate perspective)
-- BONUS: Add force directions to spin and collide bubble chart elements
+* An entry modal to the page (1 day)
+* There will be bubbles of different colors (1 day)
+* Within there will be smaller bubbles that correlate to a dual color combo circle for individual supers (2 days)
+* When you click on a small super bubble an about page about the super will come up (2 days)
+* on hover the name of the hero will pop up (1 day)
+
+## In addition, this project will include:
+* A production README
 
 ### Architecture & Technologies
 This project will be implemented with the following technologies:
@@ -19,7 +20,6 @@ This project will be implemented with the following technologies:
 - CSS
 - Marvel API
 
-### Wireframe
-<img src="https://i.imgur.com/ima37R3.png" />
+
 
 
