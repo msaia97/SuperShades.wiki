@@ -1,7 +1,5 @@
 Welcome to the SuperShades wiki! Super Shades is a site where you can check out some of the most popular Marvel superheroes and their costume color schemes!. Check it out here: [Super Shades](https://msaia97.github.io/SuperShades/)
 
-[Go to the Support Web Site](https://support.west-wind.com)
-
 ### Functionality & MVP
 * An entry modal to the page (1 day)
 * There will be bubbles of different colors (1 day)
