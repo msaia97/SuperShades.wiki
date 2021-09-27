@@ -16,7 +16,8 @@ This project will be implemented with the following technologies:
 - CSS
 
 ### Wireframe
-<img src="https://i.imgur.com/P4mqKrJ.png" />
+<img src="https://imgur.com/hjfJLB1" />
+
 
 
 
